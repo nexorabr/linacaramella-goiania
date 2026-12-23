@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Lina Caramella Doceria · Goiânia</title>
+<meta name="description" content="Cafés, tortas, pavês e naked cakes da Lina Caramella Doceria, em Goiânia. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--v:#1f3a2d;--v2:#2b4d3c;--r:#e9a3b8;--rd:#9c3a62;--a:#f2c230;--c:#fbf3ee;--t:#1a2a21;--m:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 'DM Sans',sans-serif;background:var(--c);color:var(--t)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Abhaya Libre',serif;font-weight:800;line-height:1}
+a{color:inherit}
+.bt{display:inline-block;background:var(--a);color:var(--v);font-weight:700;text-decoration:none;padding:15px 26px;border-radius:6px;border:2px solid var(--v);box-shadow:4px 4px 0 var(--v)}
+.bt.alt{background:transparent;color:var(--c);border-color:var(--c);box-shadow:4px 4px 0 var(--r)}
+.sec{padding:84px var(--m)}
+.rot{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px;display:block}
+.dk .rot{color:var(--a)} .lt .rot{color:var(--rd)}
+.dk{background:var(--v);color:var(--c)}
+.in{max-width:1180px;margin:0 auto}
+h2{font-size:clamp(40px,7vw,72px);margin-bottom:34px}
+/* topo */
+.top{background:var(--v);color:var(--c);display:grid;grid-template-columns:minmax(0,1fr)}
+.top .pf{aspect-ratio:4/4.6;overflow:hidden}.top .pf img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:44px var(--m) 60px}
+.top h1{font-size:clamp(54px,15vw,120px);color:var(--c)}
+.top h1 em{font-style:normal;color:var(--r)}
+.top p{margin:22px 0 30px;max-width:460px;font-size:19px}
+.top .bs{display:flex;gap:16px;flex-wrap:wrap}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(100vh,860px)}
+.top .tx{align-self:center;padding:60px var(--m)}.top .pf{aspect-ratio:auto;order:2;height:100%}}
+/* faixa */
+.fx{background:var(--a);color:var(--v);padding:22px var(--m);text-align:center;font-family:'Abhaya Libre',serif;font-weight:800;font-size:clamp(24px,4.6vw,38px)}
+/* vitrine */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:2px solid var(--v);box-shadow:6px 6px 0 var(--r);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:3/4;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.ct{padding:16px 16px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.ct h3{font-size:25px}.ct p{font-size:15px;flex:1}
+.ct .bt{padding:11px 16px;font-size:15px;text-align:center;box-shadow:3px 3px 0 var(--v)}
+.card:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}
+.card:last-child:nth-child(odd) .pic{width:50%;aspect-ratio:3/4;flex:none}
+.card:last-child:nth-child(odd) .ct{justify-content:center}
+@media(min-width:900px){.grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:26px}.card{grid-column:span 2}.card:nth-child(4),.card:nth-child(5){grid-column:span 3;flex-direction:row}.card:nth-child(4) .pic,.card:nth-child(5) .pic{width:48%;flex:none;aspect-ratio:3/4}.card:last-child:nth-child(odd){grid-column:span 3}.ct h3{font-size:30px}}
+/* salão */
+.sal{display:grid;gap:30px;grid-template-columns:minmax(0,1fr);align-items:center}
+.sal .pic{aspect-ratio:4/5;overflow:hidden;border:2px solid var(--c)}.sal .pic img{width:100%;height:100%;object-fit:cover}
+.sal p{font-size:19px;margin-bottom:18px;max-width:520px}
+@media(min-width:900px){.sal{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:70px}}
+/* frase */
+.fr{background:var(--r);color:var(--v);padding:90px var(--m);text-align:center}
+.fr p{font-family:'Abhaya Libre',serif;font-weight:800;font-size:clamp(36px,7.4vw,84px);line-height:1.02;max-width:980px;margin:0 auto}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g{overflow:hidden;aspect-ratio:1;border:2px solid var(--v)}.g img{width:100%;height:100%;object-fit:cover}
+@media(min-width:900px){.gal{grid-template-columns:repeat(5,minmax(0,1fr))}}
+/* depoimentos */
+blockquote{border-left:4px solid var(--a);padding:6px 0 6px 22px;margin-bottom:34px;max-width:760px}
+blockquote p{font-size:19px;line-height:1.55}
+cite{display:block;margin-top:12px;font-style:normal;font-weight:700;color:var(--r)}
+/* pedido */
+form[data-pedido]{background:#fff;border:2px solid var(--v);box-shadow:8px 8px 0 var(--r);padding:28px;max-width:720px}
+fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:20px}
+legend{font-family:'Abhaya Libre',serif;font-weight:800;font-size:28px;margin-bottom:12px}
+fieldset label{display:flex;gap:10px;align-items:center;padding:12px 14px;border:2px solid var(--v);border-radius:6px;cursor:pointer;background:var(--c)}
+label:has(input[type=checkbox]:checked){background:var(--v);color:var(--c)}
+label:has(:focus-visible){outline:3px solid var(--rd);outline-offset:2px}
+input[type=checkbox]{accent-color:var(--a);width:20px;height:20px}
+input[type=text]{width:100%;padding:13px;border:2px solid var(--v);border-radius:6px;font:inherit;margin:8px 0 16px}
+[data-msg]{background:var(--c);padding:14px;border-radius:6px;margin-bottom:18px;font-size:15px}
+form .bt{width:100%;text-align:center}
+/* duvidas */
+details{border-bottom:2px solid var(--c);padding:20px 0;max-width:760px}
+summary{font-family:'Abhaya Libre',serif;font-weight:800;font-size:27px;cursor:pointer}
+details p{margin-top:10px}
+/* horario */
+.hr{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+.hr ul{list-style:none;padding:0;max-width:460px}.hr li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:2px solid var(--v)}
+.hr address{font-style:normal;font-size:20px;margin-bottom:24px}
+@media(min-width:900px){.hr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+footer{background:var(--v);color:var(--c);padding:44px var(--m) 130px;text-align:center;font-size:15px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .35s;text-align:center}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{left:auto;right:24px;width:auto}}
+</style></head><body>
+<header class="top">
+ <div class="pf"><img src="img/hero.jpg" alt="Torta de frutas vermelhas da Lina Caramella" width="1200" height="1200"></div>
+ <div class="tx">
+  <span class="rot" style="color:var(--a)" data-abre="0">Doceria e cafeteria · Goiânia</span>
+  <h1 data-abre="1">Lina <em>Caramella</em> Doceria</h1>
+  <p data-abre="2">Tortas, pavês, naked cakes e café da manhã servidos num salão verde cheio de flores. Escolha o que você quer e peça pelo WhatsApp.</p>
+  <div class="bs" data-abre="3"><a data-btn class="bt" href="#vitrine">Ver o que tem</a><a data-btn class="bt alt" href="https://wa.me/5562982727195?text=Oi%2C%20Lina%20Caramella%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+ </div>
+</header>
+<div class="fx">4,7 de nota no Google · 626 avaliações</div>
+<section class="sec lt" id="vitrine"><div class="in"><span class="rot">A vitrine</span><h2>O que a gente serve</h2><div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/f1.jpg" alt="Torta de frutas vermelhas" loading="lazy" width="900" height="1200"></div><div class="ct"><h3>Torta de frutas vermelhas</h3><p>Fatia cremosa com calda de frutas vermelhas, morangos e mirtilos no prato.</p><a data-btn class="bt" href="https://wa.me/5562982727195?text=Oi%21%20Vim%20pelo%20site%20da%20Lina%20Caramella%20e%20quero%20pedir%3A%20Torta%20de%20frutas%20vermelhas.%20Quanto%20custa%20e%20como%20fa%C3%A7o%3F" target="_blank" rel="noopener">Pedir esta</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/f2.jpg" alt="Café da manhã completo" loading="lazy" width="900" height="1200"></div><div class="ct"><h3>Café da manhã completo</h3><p>Suco, pão de queijo, croissant, ovos, café, bolo e fruta numa mesa só.</p><a data-btn class="bt" href="https://wa.me/5562982727195?text=Oi%21%20Vim%20pelo%20site%20da%20Lina%20Caramella%20e%20quero%20pedir%3A%20Caf%C3%A9%20da%20manh%C3%A3%20completo.%20Quanto%20custa%20e%20como%20fa%C3%A7o%3F" target="_blank" rel="noopener">Pedir esta</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/f3.jpg" alt="Croissant com café" loading="lazy" width="900" height="1200"></div><div class="ct"><h3>Croissant com café</h3><p>Croissant folhado no prato e cappuccino com borda de chocolate.</p><a data-btn class="bt" href="https://wa.me/5562982727195?text=Oi%21%20Vim%20pelo%20site%20da%20Lina%20Caramella%20e%20quero%20pedir%3A%20Croissant%20com%20caf%C3%A9.%20Quanto%20custa%20e%20como%20fa%C3%A7o%3F" target="_blank" rel="noopener">Pedir esta</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/f4.jpg" alt="Pavê de frutas" loading="lazy" width="900" height="1200"></div><div class="ct"><h3>Pavê de frutas</h3><p>Taça de pé alto com morangos fatiados e docinhos por cima, laço rosa.</p><a data-btn class="bt" href="https://wa.me/5562982727195?text=Oi%21%20Vim%20pelo%20site%20da%20Lina%20Caramella%20e%20quero%20pedir%3A%20Pav%C3%AA%20de%20frutas.%20Quanto%20custa%20e%20como%20fa%C3%A7o%3F" target="_blank" rel="noopener">Pedir esta</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/f5.jpg" alt="Naked cake de frutas" loading="lazy" width="900" height="1200"></div><div class="ct"><h3>Naked cake de frutas</h3><p>Massa à mostra, creme e cobertura de frutas vermelhas.</p><a data-btn class="bt" href="https://wa.me/5562982727195?text=Oi%21%20Vim%20pelo%20site%20da%20Lina%20Caramella%20e%20quero%20pedir%3A%20Naked%20cake%20de%20frutas.%20Quanto%20custa%20e%20como%20fa%C3%A7o%3F" target="_blank" rel="noopener">Pedir esta</a></div></article></div></div></section>
+<section class="sec dk"><div class="in sal">
+ <div data-entra="foto"><div class="pic"><img src="img/f0.jpg" alt="Salão da Lina Caramella com parede verde e flores rosa" loading="lazy" width="965" height="1200"></div></div>
+ <div data-entra="sobe"><span class="rot">O salão</span><h2>Um salão verde com flores rosa</h2><p>Mesas, cadeiras de cores diferentes e uma árvore florida ao lado da escada. Dá para ir tomar um café, comer com calma ou encontrar alguém.</p><p>Quem já foi diz que o ambiente é confortável, bonito e climatizado.</p><a data-btn class="bt" href="#horario">Ver horário e endereço</a></div>
+</div></section>
+<section class="fr"><p data-palavras>Cada fatia, cada taça e cada café chegam à mesa feitos para você ficar mais um pouco.</p></section>
+<section class="sec lt"><div class="in"><span class="rot">Da casa</span><h2>Um olhar de perto</h2><div class="gal"><div class="g g0"><img src="img/g_torta.jpg" alt="Torta de frutas vermelhas" loading="lazy"></div><div class="g g1"><img src="img/g_flores.jpg" alt="Flores no salão" loading="lazy"></div><div class="g g2"><img src="img/g_cappuccino.jpg" alt="Cappuccino com borda de chocolate" loading="lazy"></div><div class="g g3"><img src="img/g_pave.jpg" alt="Pavê de frutas" loading="lazy"></div><div class="g g4"><img src="img/g_cafe1.jpg" alt="Café da manhã" loading="lazy"></div><div class="g g5"><img src="img/g_naked.jpg" alt="Naked cake" loading="lazy"></div><div class="g g6"><img src="img/g_croissant.jpg" alt="Croissant" loading="lazy"></div><div class="g g7"><img src="img/g_frutas.jpg" alt="Frutas frescas" loading="lazy"></div><div class="g g8"><img src="img/g_cafe2.jpg" alt="Pão de queijo e café" loading="lazy"></div><div class="g g9"><img src="img/g_salao_topo.jpg" alt="Salão da Lina" loading="lazy"></div></div></div></section>
+<section class="sec dk"><div class="in"><span class="rot">Quem foi</span><h2>Quem deu 5 estrelas</h2><blockquote data-entra="sobe"><p>Ambiente confortável,  bonito e gostoso.  Passei horas e nem vi o tempo passar, bom atendimento e excelentes pratos. Recomendo,  excelente para um café,  uma confraternização ou trabalho.</p><cite>Malluh D., no Google</cite></blockquote><blockquote data-entra="sobe"><p>O local é maravilhoso! Ambiente climatizado, música agradável, decoração linda, tudo muito delicioso! Vou lá com minha bebê desde que ela era recém nascida. Todos muito respeitosos e solícitos. Os donos são acessíveis e muito educados. Sou cliente assídua! Comemorei meu aniversário com um café da manhã lá. Todos os convidados amaram!</p><cite>Jéssica R., no Google</cite></blockquote><blockquote data-entra="sobe"><p>Eu estou simplesmente encantada com o atendimento de vocês! Maravilhosas! ♥<br>Moro em MG e precisei encomendar uma cesta de café da manhã para presentear em Goiânia, e vocês me deram total suporte do início ao fim. Foram, sem dúvida, a minha melhor escolha! ♥<br>Com certeza, quando eu for a GO, farei questão de tomar um café aí e agradecer pessoalmente por tanta atenção, cuidado e carinho. Lindezas, muito obrigada! Nota um milhão para vocês! ♥</p><cite>laura M., no Google</cite></blockquote></div></section>
+<section class="sec lt"><div class="in"><span class="rot">Faça o seu</span><h2>Monte o pedido</h2>
+<form data-pedido="5562982727195" data-oi="Oi, Lina Caramella! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+ <fieldset><legend>O que vai hoje?</legend>
+ <label><input type="checkbox" value="torta de frutas vermelhas" checked>Torta de frutas vermelhas</label>
+ <label><input type="checkbox" value="café da manhã completo">Café da manhã completo</label>
+ <label><input type="checkbox" value="croissant com café">Croissant com café</label>
+ <label><input type="checkbox" value="pavê de frutas">Pavê de frutas</label>
+ <label><input type="checkbox" value="naked cake de frutas">Naked cake de frutas</label></fieldset>
+ <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+ <p data-msg aria-live="polite">Oi, Lina Caramella! Vim pelo site e quero fazer um pedido.</p>
+ <a data-btn data-envia class="bt" href="https://wa.me/5562982727195" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+</form></div></section>
+<section class="sec dk"><div class="in"><span class="rot">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha acima e envie pelo WhatsApp: a mensagem já sai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De terça a sábado, das 8h às 19h. Segunda das 11h às 19h e domingo das 8h às 12h.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Dá sim: Av. Ipanema, 667, Jardim Atlântico, Goiânia.</p></details>
+</div></section>
+<section class="sec lt" id="horario"><div class="in hr"><div><span class="rot">Horário e endereço</span><h2>Venha tomar um café</h2><address>Av. Ipanema, 667 - Quadra 13 Lote 01<br>Jardim Atlântico, Goiânia - GO<br>74343-010</address><a data-btn class="bt" href="https://wa.me/5562982727195?text=Oi%21%20Vim%20pelo%20site%20da%20Lina%20Caramella%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div><ul><li><span>Segunda-feira</span><b>11:00 – 19:00</b></li><li><span>Terça-feira</span><b>08:00 – 19:00</b></li><li><span>Quarta-feira</span><b>08:00 – 19:00</b></li><li><span>Quinta-feira</span><b>08:00 – 19:00</b></li><li><span>Sexta-feira</span><b>08:00 – 19:00</b></li><li><span>Sábado</span><b>08:00 – 19:00</b></li><li><span>Domingo</span><b>08:00 – 12:00</b></li></ul></div></section>
+<footer>Lina Caramella Doceria · Goiânia · @lina_caramella_doceria</footer>
+<a data-btn class="bt fixo" id="fixo" href="https://wa.me/5562982727195?text=Oi%21%20Vim%20pelo%20site%20da%20Lina%20Caramella%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
